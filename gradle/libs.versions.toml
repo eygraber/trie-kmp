@@ -5,13 +5,13 @@ android-sdk-compile = "35"
 android-sdk-target = "35"
 android-sdk-min = "24"
 
-conventions = "0.0.106"
+conventions = "0.0.107"
 
 detekt = "2.0.0-alpha.7"
 
 dokka = "2.3.0"
 
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinxBenchmarks = "0.5.0"
 
 ktlint = "1.8.0"
